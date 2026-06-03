@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --charcoal:      #4A4A4A;
+  --charcoal-dark: #2e2e2e;
+  --coolgray:      #CBCBCB;
+  --ivory:         #FFFFE3;
+  --slate:         #6D819C;
+}
+
+html, body {
+  background-color: var(--charcoal-dark);
+  color: var(--ivory);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* { box-sizing: border-box; }
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--charcoal-dark); }
+::-webkit-scrollbar-thumb { background: var(--slate); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #8a9bb5; }
+
+::selection { background: rgba(109,129,156,0.4); color: var(--ivory); }
+
+img { display: block; }
+
+button { cursor: pointer; }
